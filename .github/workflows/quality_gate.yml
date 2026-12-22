@@ -1,0 +1,46 @@
+name: Practical work - REST, gRPC and events
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check event processing
+        run: node events.cjs
+      - name: Prepare services
+        run: |
+          unzip -q Shop.zip
+          python -m pip install -r microservices_app/requirements.txt -r grpc_app/requirements.txt
+      - name: Flake8 and Ruff
+        working-directory: microservices_app
+        run: |
+          python -m flake8 . --select=E9,F63,F7,F82
+          ruff check .
+      - name: Bandit SAST
+        working-directory: microservices_app
+        run: bandit -r products_service orders_service customers_service api_gateway -ll
+      - name: Tests and coverage
+        working-directory: microservices_app
+        run: |
+          set -o pipefail
+          python -m pytest -q --cov=products_service --cov=api_gateway --cov-fail-under=85 --cov-report=term-missing | tee results.txt
+          echo '~~~' >> "$GITHUB_STEP_SUMMARY"
+          tail -n 16 results.txt >> "$GITHUB_STEP_SUMMARY"
+          echo '~~~' >> "$GITHUB_STEP_SUMMARY"
+      - name: REST web application
+        run: python microservices_app/run.py --check
+      - name: gRPC web application
+        run: python grpc_app/run.py --check
