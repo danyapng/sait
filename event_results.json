@@ -1,0 +1,37 @@
+{
+  "remaining": 7,
+  "notices": [
+    "Получен заказ 71"
+  ],
+  "attempts": 2,
+  "dead": [
+    {
+      "name": "warehouse",
+      "offset": 2,
+      "event": {
+        "type": "OrderCreated",
+        "version": 1,
+        "id": "evt-72",
+        "orderId": 72,
+        "productId": 2,
+        "customerId": 1,
+        "quantity": -1
+      },
+      "reason": "Неверный формат события"
+    },
+    {
+      "name": "mail",
+      "offset": 2,
+      "event": {
+        "type": "OrderCreated",
+        "version": 1,
+        "id": "evt-72",
+        "orderId": 72,
+        "productId": 2,
+        "customerId": 1,
+        "quantity": -1
+      },
+      "reason": "Неверный формат события"
+    }
+  ]
+}
