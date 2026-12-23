@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#faf9f5">
+<title>Анна Власова | Стоматолог-терапевт · Учебный проект</title>
+<link rel="stylesheet" href="dental.css"><script defer src="dental.js"></script>
+</head><body id="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="tooth" viewBox="0 0 48 48"><path d="M24 7C15 2 5 5 5 16c0 6 4 9 5 16 1 5 2 11 6 11 5 0 2-17 8-17s3 17 8 17c4 0 5-6 6-11 1-7 5-10 5-16C43 5 33 2 24 7Zm0 0 6 3"/><path d="M12 17q0-5 5-5"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 5 3 3 5-5"/></symbol>
+</defs></svg>
+<header><div class="wrap bar">
+<a class="brand" href="#top"><svg><use href="#tooth"/></svg>Анна Власова</a>
+<nav id="links"><a href="#about">О враче</a><a href="#services">Услуги и цены</a><a href="#cases">Мои работы</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a></nav>
+<button class="btn mini" data-open>Записаться <svg><use href="#arrow"/></svg></button>
+<button id="menu" aria-label="Меню" aria-expanded="false" aria-controls="links">☰</button>
+</div></header>
+<main>
+<section class="hero wrap">
+<div class="intro"><div class="label"><i></i> Стоматолог-терапевт · Москва</div>
+<h1>Анна<br><em>Власова</em></h1>
+<p>Помогаю сохранить здоровье зубов и естественную красоту улыбки. Спокойно объясняю каждый этап и даю время на вопросы.</p>
+<div class="actions"><button data-open class="btn"><svg><use href="#calendar"/></svg>Записаться на приём</button><a href="#services">Услуги и цены <span>↓</span></a></div>
+<small>Учебная версия · Запись в деморежиме</small></div>
+<div class="portrait"><img src="anna.jpg" alt="Портрет Анны Власовой, вымышленного врача" fetchpriority="high"><div class="badge"><b>12</b> лет<br>практики</div></div>
+</section>
+<section id="about" class="tint"><div class="wrap split">
+<img loading="lazy" src="cabinet.jpg" alt="Интерьер демонстрационного стоматологического кабинета">
+<div><div class="label">О враче</div><h2>Сначала <em>разговор</em></h2>
+<p>На первой встрече я спрашиваю, что вас беспокоит и как проходили прошлые визиты. Затем провожу осмотр, показываю, на что стоит обратить внимание, и вместе с вами составляю план лечения.</p>
+<dl><div><dt>2014</dt><dd>Высшее образование по специальности «Стоматология»</dd></div><div><dt>2016</dt><dd>Ординатура по терапевтической стоматологии</dd></div><div><dt>2024</dt><dd>Повышение квалификации по эстетической реставрации зубов</dd></div></dl></div></div></section>
+<section id="services" class="wrap block"><div class="label">Прайс-лист</div><h2>Услуги <em>и цены</em></h2>
+<div id="filters" class="chips" aria-label="Категории услуг"></div><div id="list"></div>
+<small>Цены указаны для примера. На реальном приёме стоимость согласуют после осмотра.</small></section>
+<section id="cases" class="tint"><div class="wrap block"><div class="label">Примеры из практики</div><h2>Мои <em>работы</em></h2>
+<div class="cards">
+<article><div class="label">01 / Реставрация</div><h3>Скол переднего зуба</h3><p>Пациент хотел вернуть привычную форму зуба. Подобрали оттенок материала при дневном свете, восстановили край и проверили, удобно ли смыкаются зубы.</p><button data-service="4">О реставрации ↗</button></article>
+<article><div class="label">02 / Профилактика</div><h3>Налёт после брекетов</h3><p>После снятия брекетов на эмали остались участки налёта. Провели профессиональную гигиену и на модели показали, как ухаживать за зубами с ретейнером.</p><button data-service="1">О гигиене ↗</button></article>
+<article><div class="label">03 / Терапия</div><h3>Замена старой пломбы</h3><p>Между зубами застревала пища. При осмотре обнаружили дефект пломбы. Восстановили контакт между соседними зубами и проверили его зубной нитью.</p><button data-service="3">О замене пломбы ↗</button></article></div>
+<small>Учебные примеры. Истории пациентов и отзывы вымышлены.</small></div></section>
+<section id="reviews" class="wrap block center"><div class="label">Отзывы пациентов</div>
+<div aria-live="polite"><blockquote id="quote"></blockquote><b id="author"></b></div>
+<div class="controls"><button aria-label="Предыдущий отзыв" id="prev">←</button><span id="counter"></span><button aria-label="Следующий отзыв" id="next">→</button></div></section>
+<section id="contacts"><div class="wrap block"><div class="label">Контакты</div><h2>Адрес и <em>часы приёма</em></h2>
+<div class="cards"><div><h3>Кабинет</h3><p>Москва, ул. Примерная, 12<br>2 этаж, кабинет 204</p></div><div><h3>График по Москве</h3><p>Пн, ср, пт · 09:00 - 18:00<br>Суббота · 10:00 - 15:00</p></div><div><h3>Для связи</h3><p>+7 (000) 000-00-00<br>anna@example.com</p></div></div>
+<button class="btn light" data-open>Выбрать время <svg><use href="#arrow"/></svg></button>
+<button id="mine">Мои заявки</button>
+<footer>Учебный проект. Врач, фотографии, адрес и контакты вымышлены. Сайт не оказывает медицинских услуг. <a href="#top">Наверх ↑</a></footer></div></section>
+</main>
+<dialog id="modal" aria-labelledby="title"><button id="close" aria-label="Закрыть">×</button><div class="label">Демонстрационная форма</div><h2 id="title">Запись на приём</h2>
+<form id="booking"><p class="notice">Используйте вымышленные данные. Заявка останется в этом браузере, врач её не получит.</p>
+<label>Услуга<select id="service" required></select></label>
+<label>Дата приёма<select id="day" required></select></label>
+<fieldset><legend>Время по Москве</legend><div class="chips" id="slots"></div></fieldset>
+<div class="fields"><label>Имя<input id="patient" autocomplete="off" placeholder="Анна" maxlength="60" required></label><label>Телефон<input id="tel" type="tel" autocomplete="off" maxlength="20" placeholder="+7 000 000-00-00" required></label></div>
+<label class="consent"><input type="checkbox" required>Понимаю, что это пробная запись без отправки данных врачу.</label>
+<div role="alert" id="error"></div><button class="btn" type="submit">Оставить пробную заявку</button></form>
+<div id="history" hidden></div></dialog>
+</body></html>
